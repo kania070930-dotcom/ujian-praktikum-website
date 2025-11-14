@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Nunito:wght@300;400;700&family=Dancing+Script:wght@500;700&family=Quicksand:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    background: #ffe6f3;
+    font-family: Poppins;
+    color: #444;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+.header h1 {
+    color: #ff80b3;
+    font-size: 36px;
+    text-shadow: 0 0 5px rgba(255, 118, 172, 0.3);
+}
+.subtitle {
+    color: #ff99c8;
+}
+
+/* QUOTE DEFAULT */
+.quote-container {
+    display: grid;
+    gap: 20px;
+    max-width: 650px;
+    margin: auto;
+    padding: 20px;
+}
+.quote-card {
+    background: #ffb6d9;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px dashed white;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(255, 105, 160, 0.25);
+}
+
+/* RANDOM BUTTON */
+.random-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 20px;
+    font-size: 16px;
+    background: #ff99c8;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(255, 105, 160, 0.35);
+    transition: 0.2s;
+}
+.random-btn:hover {
+    transform: scale(1.05);
+    background: #ff80b3;
+}
+
+.separator {
+    margin: 40px auto;
+    width: 60%;
+    border: none;
+    border-top: 2px dashed #ffb6d9;
+}
+
+/* EDITOR */
+.editor-container {
+    background: #ffd1e8;
+    width: 85%;
+    max-width: 550px;
+    padding: 25px;
+    border-radius: 20px;
+    margin: auto;
+    box-shadow: 0 8px 15px rgba(255, 118, 172, 0.25);
+}
+
+.editor-title {
+    text-align: center;
+    color: #ff80b3;
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 110px;
+    border-radius: 15px;
+    border: 2px solid #ffb6d9;
+    padding: 15px;
+    font-size: 15px;
+    resize: none;
+}
+
+/* OPTIONS */
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.options select {
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid #ffaad3;
+}
+
+/* TOMBOL TAMBAH QUOTE */
+.create-btn {
+    margin-top: 18px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background: #ff99c8;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .2s;
+}
+.create-btn:hover {
+    background: #ff80b3;
+    transform: scale(1.03);
+}
+
+/* CARD QUOTE BUATAN USER */
+.card-container {
+    margin: 25px auto;
+    width: 90%;
+    max-width: 650px;
+}
+
+.bg1 { background: #ffb6d9; }
+.bg2 { background: #ffe3f1 url('https://i.imgur.com/JgP0TQc.png'); }
+.bg3 { background: linear-gradient(135deg, #ffa6cf, #ffcde9); }
+.bg4 { background: #ffdef0 url('https://i.imgur.com/ugfT2kb.png'); }
+
+.user-card {
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 15px rgba(255, 105, 160, 0.25);
+    font-size: 18px;
+    line-height: 1.5;
+    opacity: 0;
+    transform: scale(0.9);
+    animation: popIn .4s forwards;
+}
+
+@keyframes popIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* ================= PROFILE SECTION ================= */
+.profile-section {
+    margin-top: 60px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.profile-card {
+    background: linear-gradient(135deg, #ffd8e8, #ffeaf3, #ffcfe0);
+    padding: 35px;
+    border-radius: 25px;
+    max-width: 450px;
+    margin: 0 auto;
+    box-shadow: 0 6px 22px rgba(255, 148, 185, 0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 0 18px rgba(255, 183, 206, 0.7);
+    margin-bottom: 18px;
+}
+
+.profile-name {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.7rem;
+    color: #d14b7b;
+    margin-bottom: 10px;
+}
+
+.profile-bio {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #7a5370;
+    line-height: 1.6;
+    padding: 0 15px;
+    letter-spacing: 0.3px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

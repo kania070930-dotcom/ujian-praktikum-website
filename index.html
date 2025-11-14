@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Quotes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>♡ Daily Cute Quotes ♡</h1>
+        <p class="subtitle">a little reminder to brighten your day</p>
+    </div>
+
+    <!-- QUOTES DEFAULT -->
+    <div class="quote-container" id="defaultQuotes">
+        <div class="quote-card">“You deserve to feel loved, even by yourself.”</div>
+        <div class="quote-card">“Breathe. You’re doing your best, and that’s enough.”</div>
+        <div class="quote-card">“Choose kindness — it looks good on you.”</div>
+        <div class="quote-card">“Be the reason someone believes in soft hearts.”</div>
+        <div class="quote-card">“Little progress is still progress, keep going ♡.”</div>
+    </div>
+
+    <!-- TOMBOL RANDOM QUOTE -->
+    <button id="randomBtn" class="random-btn">♡ Random Quote ♡</button>
+
+    <hr class="separator">
+
+    <!-- EDITOR QUOTE BARU -->
+    <div class="editor-container">
+        <h2 class="editor-title">♡ Buat Quote Cantik Kamu Sendiri ♡</h2>
+
+        <textarea id="quoteInput" placeholder="Tulis quote kamu di sini..."></textarea>
+
+        <div class="options">
+            <div>
+                <label>Background Card:</label>
+                <select id="bgSelect">
+                    <option value="bg1">Soft Pink</option>
+                    <option value="bg2">Pastel Hearts</option>
+                    <option value="bg3">Pink Gradient</option>
+                    <option value="bg4">Cute Dots</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Font:</label>
+                <select id="fontSelect">
+                    <option value="Poppins">Poppins</option>
+                    <option value="Nunito">Nunito</option>
+                    <option value="Dancing Script">Dancing Script</option>
+                    <option value="Quicksand">Quicksand</option>
+                </select>
+            </div>
+        </div>
+
+        <button id="createBtn" class="create-btn">♡ Tambah Quote ♡</button>
+    </div>
+
+    <!-- TEMPAT QUOTE YANG DIBUAT USER -->
+    <div class="card-container" id="cardContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- ================= PROFILE SECTION ================= -->
+<section class="profile-section">
+    <div class="profile-card">
+        <h2 class="profile-name">Kania</h2>
+
+        <p class="profile-bio">
+            "A student who loves writing sweet little quotes, turning small moments into meaning, and creating a soft pink space to share gentle feelings."
+        </p>
+    </div>
+</section
+<section class="contact-section">
+    <h2 class="contact-title">Contact Me</h2>
+
+    <div class="contact-container">
+        <a href="mailto:kania.contact@example.com" class="contact-button">
+            📧 Email
+        </a>
+
+        <a href="https://instagram.com/kania.pinkspace" target="_blank" class="contact-button">
+            💗 Instagram
+        </a>
+
+        <a href="https://wa.me/000000000000" target="_blank" class="contact-button">
+            💬 WhatsApp
+        </a>
+    </div>
+</section>
